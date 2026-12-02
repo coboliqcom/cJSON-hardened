@@ -627,11 +627,12 @@ cJSON supports parsing and printing JSON that contains objects that have multipl
 <!-- DECODEIQ_MCP_CTA_START -->
 ---
 
-## Run Deterministic CodeTruth & Safe-Rust Lifting with Decode.IQ & Cobol.IQ
+## Deploy Decode.IQ on AWS Marketplace (100% Air-Gapped Container)
 
-Eliminate C/C++ memory undefined behavior, lift legacy C99 to `#![forbid(unsafe_code)]` Rust, migrate IBM i RPG directories to Linux, and audit COBOL/Mainframe estates with zero LLM hallucinations:
+Eliminate C/C++ memory undefined behavior, lift legacy C99/C++ to `#![forbid(unsafe_code)]` Rust or Safe Go, migrate IBM i (AS/400) RPG/DDS directories to Linux (`decodeiq move`), and verify COBOL migration parity with zero LLM hallucinations:
 
-- **Live on AWS Marketplace (Cobol.IQ Container — `$1,000/month` flat, 100% Air-Gapped):** [Subscribe on AWS Marketplace](https://aws.amazon.com/marketplace/pp/prodview-bbumbkrkamxq4)
-- **Decode.IQ MCP & CLI (C/C++ Hardening, Safe Rust/Go Lifting, IBM i RPG -> Linux):** [coboliq.com](https://coboliq.com) | `sales@coboliq.com` *(AWS Marketplace container listing launching next — [AWS Seller Profile](https://aws.amazon.com/marketplace/seller-profile?id=seller-iwwiy7ilmdwok))*
-- **IDE & Agent Ready:** Native MCP Server (`stdio` / Streamable HTTP) + Real-Time C/C++ LSP for Claude Code, Cursor, VS Code, and Amazon Bedrock.
+- **AWS Marketplace — Decode.IQ (LIVE):** [Decode.IQ - C/C++ to Safe Rust & IBM i RPG to Linux MCP Engine](https://aws.amazon.com/marketplace/pp/prodview-2qyxou4u7wqls) (`$1,000/month` flat, unlimited usage, SCMP Standard Contract, 100% air-gapped non-root Linux container)
+- **AWS Marketplace — Cobol.IQ (LIVE):** [Cobol.IQ - COBOL & Mainframe MCP Engine for AI Agents and Humans](https://aws.amazon.com/marketplace/pp/prodview-bbumbkrkamxq4) (`$1,000/month` flat, 52 deterministic mainframe tools)
+- **IDE & Agent Ready:** Streamable HTTP MCP (`0.0.0.0:8000/mcp`), stdio MCP, and real-time C/C++ LSP for Amazon Bedrock, Amazon Q Developer, Claude Code, Cursor, and VS Code.
+- **Storefront & Docs:** [All AWS Marketplace Listings](https://aws.amazon.com/marketplace/seller-profile?id=seller-iwwiy7ilmdwok) | [coboliq.com](https://coboliq.com) | `sales@coboliq.com`
 <!-- DECODEIQ_MCP_CTA_END -->
